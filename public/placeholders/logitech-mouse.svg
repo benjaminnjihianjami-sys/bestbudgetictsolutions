@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#f8fafc"/>
+  <path d="M450 150c120 0 220 115 220 280 0 190-90 315-220 315S230 620 230 430c0-165 100-280 220-280z" fill="#111827"/>
+  <path d="M450 165v210" stroke="#64748b" stroke-width="12"/>
+  <rect x="430" y="210" width="40" height="95" rx="20" fill="#60a5fa"/>
+  <path d="M320 480c70 45 230 45 300 0" fill="none" stroke="#334155" stroke-width="16" stroke-linecap="round"/>
+  <text x="450" y="790" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#043ea8">Logitech MX Master</text>
+  <text x="450" y="840" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#64748b">Wireless Productivity Mouse</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#f8fafc"/>
+  <rect x="165" y="300" width="570" height="330" rx="42" fill="#111827"/>
+  <rect x="220" y="250" width="180" height="80" rx="22" fill="#1f2937"/>
+  <circle cx="455" cy="465" r="135" fill="#334155"/>
+  <circle cx="455" cy="465" r="92" fill="#0f172a"/>
+  <circle cx="455" cy="465" r="44" fill="#60a5fa"/>
+  <rect x="620" y="340" width="72" height="42" rx="12" fill="#e63312"/>
+  <text x="450" y="740" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#043ea8">Canon EOS M50</text>
+  <text x="450" y="790" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#64748b">Creator Camera Kit</text>
+</svg>
